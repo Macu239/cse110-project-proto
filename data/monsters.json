@@ -1,0 +1,82 @@
+[
+  {
+    "id": "goblin",
+    "name": "CSS Goblin",
+    "cssArtClass": "monster-goblin",
+    "imageSrc": null,
+    "hitColor": "#4caf50",
+    "description": "A low-priority creature with terrible cascade hygiene."
+  },
+  {
+    "id": "skeleton",
+    "name": "CSS Skeleton",
+    "cssArtClass": "monster-skeleton",
+    "imageSrc": null,
+    "hitColor": "#e0e0e0",
+    "description": "An undead element with no box model."
+  },
+  {
+    "id": "spider",
+    "name": "CSS Spider",
+    "cssArtClass": "monster-spider",
+    "imageSrc": null,
+    "hitColor": "#7b1fa2",
+    "description": "Eight-legged specificity nightmare."
+  },
+  {
+    "id": "slime",
+    "name": "CSS Slime",
+    "cssArtClass": "monster-slime",
+    "imageSrc": null,
+    "hitColor": "#8bc34a",
+    "description": "Overflows its container. Always."
+  },
+  {
+    "id": "knight",
+    "name": "CSS Knight",
+    "cssArtClass": "monster-knight",
+    "imageSrc": null,
+    "hitColor": "#42a5f5",
+    "description": "High z-index. Blocks everything."
+  },
+  {
+    "id": "wizard",
+    "name": "CSS Wizard",
+    "cssArtClass": "monster-wizard",
+    "imageSrc": null,
+    "hitColor": "#ff9800",
+    "description": "Applies !important to every attack."
+  },
+  {
+    "id": "lich",
+    "name": "CSS Lich",
+    "cssArtClass": "monster-lich",
+    "imageSrc": null,
+    "hitColor": "#9c27b0",
+    "description": "Undead and deeply nested."
+  },
+  {
+    "id": "drake",
+    "name": "CSS Drake",
+    "cssArtClass": "monster-drake",
+    "imageSrc": null,
+    "hitColor": "#f44336",
+    "description": "Breathes deprecated properties."
+  },
+  {
+    "id": "shadow",
+    "name": "CSS Shadow",
+    "cssArtClass": "monster-shadow",
+    "imageSrc": null,
+    "hitColor": "#37474f",
+    "description": "display: none. But it is very much here."
+  },
+  {
+    "id": "demon",
+    "name": "The CSS Demon",
+    "cssArtClass": "monster-demon",
+    "imageSrc": null,
+    "hitColor": "#ae2012",
+    "description": "Created the cascade. Resents you for using it."
+  }
+]

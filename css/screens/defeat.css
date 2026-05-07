@@ -1,0 +1,80 @@
+/* ===== Defeat Screen Layout ===== */
+#defeat-screen {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.75rem;
+  text-align: center;
+  padding: 2rem 1rem;
+  position: relative;
+}
+
+/* Red vignette */
+#defeat-screen::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(ellipse at center, transparent 40%, rgba(174, 32, 18, 0.18) 100%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+#defeat-screen > * { position: relative; z-index: 1; }
+
+#defeat-screen h1 {
+  color: var(--oxidized-iron);
+  font-size: clamp(2rem, 6vw, 3.2rem);
+}
+
+.end-flavour {
+  color: var(--pearl-aqua);
+  font-size: 1rem;
+}
+
+/* ===== Fatal Snippet Callout ===== */
+.fatal-callout {
+  width: 100%;
+  max-width: 460px;
+  border: 1px solid var(--oxidized-iron);
+  background: rgba(174, 32, 18, 0.1);
+  padding: 0.9rem 1.2rem;
+  text-align: left;
+}
+
+.fatal-label {
+  font-size: 0.78rem;
+  color: var(--rusty-spice);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.4rem;
+}
+
+.fatal-syntax {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  color: var(--vanilla-custard);
+  word-break: break-all;
+}
+
+.fatal-desc {
+  font-size: 0.82rem;
+  color: var(--pearl-aqua);
+  margin-top: 0.3rem;
+}
+
+/* ===== Retry button — disabled state built into main.css ===== */
+.btn-retry {
+  font-size: 1rem;
+  padding: 0.7rem 2.2rem;
+  border-color: var(--rusty-spice);
+}
+
+.btn-retry:hover:not(:disabled) {
+  background: var(--rusty-spice);
+  border-color: var(--oxidized-iron);
+  color: var(--vanilla-custard);
+}

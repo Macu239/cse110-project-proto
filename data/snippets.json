@@ -1,0 +1,263 @@
+[
+  {
+    "id": "css-001",
+    "syntax": "display: flex;",
+    "category": "css-property",
+    "difficulty": "easy",
+    "description": "Sets element to flexbox layout"
+  },
+  {
+    "id": "css-002",
+    "syntax": "position: relative;",
+    "category": "css-property",
+    "difficulty": "easy",
+    "description": "Positions element relative to its normal position"
+  },
+  {
+    "id": "css-003",
+    "syntax": "box-shadow: 0 0 10px red;",
+    "category": "css-property",
+    "difficulty": "medium",
+    "description": "Adds a red glow shadow to an element"
+  },
+  {
+    "id": "css-004",
+    "syntax": "border-radius: 50%;",
+    "category": "css-property",
+    "difficulty": "easy",
+    "description": "Makes element fully circular"
+  },
+  {
+    "id": "css-005",
+    "syntax": "transition: all 0.3s ease;",
+    "category": "css-property",
+    "difficulty": "medium",
+    "description": "Smooth transition for all property changes"
+  },
+  {
+    "id": "css-006",
+    "syntax": "background: linear-gradient(to right, #001219, #005f73);",
+    "category": "css-property",
+    "difficulty": "hard",
+    "description": "Horizontal gradient background"
+  },
+  {
+    "id": "css-007",
+    "syntax": "transform: translateX(-50%);",
+    "category": "css-property",
+    "difficulty": "medium",
+    "description": "Shifts element left by half its width"
+  },
+  {
+    "id": "css-008",
+    "syntax": "opacity: 0.5;",
+    "category": "css-property",
+    "difficulty": "easy",
+    "description": "Sets element to 50% transparency"
+  },
+  {
+    "id": "css-009",
+    "syntax": "animation: spin 1s linear infinite;",
+    "category": "css-property",
+    "difficulty": "hard",
+    "description": "Applies infinite spinning animation"
+  },
+  {
+    "id": "css-010",
+    "syntax": "grid-template-columns: repeat(3, 1fr);",
+    "category": "css-property",
+    "difficulty": "hard",
+    "description": "Creates 3 equal grid columns"
+  },
+  {
+    "id": "css-011",
+    "syntax": "justify-content: space-between;",
+    "category": "css-property",
+    "difficulty": "medium",
+    "description": "Spreads flex children to opposite ends"
+  },
+  {
+    "id": "css-012",
+    "syntax": "overflow: hidden;",
+    "category": "css-property",
+    "difficulty": "easy",
+    "description": "Clips content that overflows the box"
+  },
+  {
+    "id": "sel-001",
+    "syntax": ".container > .child",
+    "category": "css-selector",
+    "difficulty": "medium",
+    "description": "Selects direct children of .container"
+  },
+  {
+    "id": "sel-002",
+    "syntax": "a:hover",
+    "category": "css-selector",
+    "difficulty": "easy",
+    "description": "Selects anchor on mouse hover"
+  },
+  {
+    "id": "sel-003",
+    "syntax": "input[type=\"text\"]",
+    "category": "css-selector",
+    "difficulty": "medium",
+    "description": "Selects text input elements"
+  },
+  {
+    "id": "sel-004",
+    "syntax": "p:first-child",
+    "category": "css-selector",
+    "difficulty": "medium",
+    "description": "Selects first paragraph child"
+  },
+  {
+    "id": "sel-005",
+    "syntax": "::before",
+    "category": "css-selector",
+    "difficulty": "easy",
+    "description": "Pseudo-element inserted before content"
+  },
+  {
+    "id": "html-001",
+    "syntax": "<section class=\"hero\"></section>",
+    "category": "html-tag",
+    "difficulty": "easy",
+    "description": "Semantic section with hero class"
+  },
+  {
+    "id": "html-002",
+    "syntax": "<link rel=\"stylesheet\" href=\"style.css\">",
+    "category": "html-tag",
+    "difficulty": "medium",
+    "description": "Links an external stylesheet"
+  },
+  {
+    "id": "html-003",
+    "syntax": "<input type=\"text\" placeholder=\"Type here\">",
+    "category": "html-tag",
+    "difficulty": "medium",
+    "description": "Text input with placeholder"
+  },
+  {
+    "id": "html-004",
+    "syntax": "<meta name=\"viewport\" content=\"width=device-width\">",
+    "category": "html-tag",
+    "difficulty": "hard",
+    "description": "Viewport meta for responsive design"
+  },
+  {
+    "id": "html-005",
+    "syntax": "<button type=\"submit\">Go</button>",
+    "category": "html-tag",
+    "difficulty": "easy",
+    "description": "Submit button with label"
+  },
+  {
+    "id": "css-013",
+    "syntax": "color: red;",
+    "category": "css-property",
+    "difficulty": "easy",
+    "description": "Sets text color to red",
+    "spellColor": "#ff0000"
+  },
+  {
+    "id": "css-014",
+    "syntax": "color: cyan;",
+    "category": "css-property",
+    "difficulty": "easy",
+    "description": "Sets text color to cyan",
+    "spellColor": "#00ffff"
+  },
+  {
+    "id": "css-015",
+    "syntax": "background-color: navy;",
+    "category": "css-property",
+    "difficulty": "easy",
+    "description": "Sets background to navy blue",
+    "spellColor": "#001f5b"
+  },
+  {
+    "id": "css-016",
+    "syntax": "color: #ff6b35;",
+    "category": "css-property",
+    "difficulty": "medium",
+    "description": "Sets text to a warm orange hex value",
+    "spellColor": "#ff6b35"
+  },
+  {
+    "id": "css-017",
+    "syntax": "border: 2px solid gold;",
+    "category": "css-property",
+    "difficulty": "medium",
+    "description": "Solid gold border 2px wide",
+    "spellColor": "#ffd700"
+  },
+  {
+    "id": "css-018",
+    "syntax": "color: rgb(0, 255, 128);",
+    "category": "css-property",
+    "difficulty": "medium",
+    "description": "Bright green using RGB function",
+    "spellColor": "rgb(0, 255, 128)"
+  },
+  {
+    "id": "css-019",
+    "syntax": "background: #1a1a2e;",
+    "category": "css-property",
+    "difficulty": "easy",
+    "description": "Deep navy background using hex",
+    "spellColor": "#1a1a2e"
+  },
+  {
+    "id": "css-020",
+    "syntax": "outline: 3px solid crimson;",
+    "category": "css-property",
+    "difficulty": "medium",
+    "description": "Crimson outline 3px wide",
+    "spellColor": "#dc143c"
+  },
+  {
+    "id": "css-021",
+    "syntax": "clip-path: polygon(50% 0%, 0% 100%, 100% 100%);",
+    "category": "css-property",
+    "difficulty": "hard",
+    "description": "Clips element into a triangle shape"
+  },
+  {
+    "id": "css-022",
+    "syntax": "filter: drop-shadow(0 0 8px lime);",
+    "category": "css-property",
+    "difficulty": "hard",
+    "description": "Lime green drop-shadow filter",
+    "spellColor": "#00ff00"
+  },
+  {
+    "id": "sel-006",
+    "syntax": "*",
+    "category": "css-selector",
+    "difficulty": "easy",
+    "description": "Universal selector — targets every element"
+  },
+  {
+    "id": "sel-007",
+    "syntax": ":root",
+    "category": "css-selector",
+    "difficulty": "easy",
+    "description": "Targets the document root element"
+  },
+  {
+    "id": "html-006",
+    "syntax": "<br>",
+    "category": "html-tag",
+    "difficulty": "easy",
+    "description": "Line break — moves content to next line"
+  },
+  {
+    "id": "html-007",
+    "syntax": "<hr>",
+    "category": "html-tag",
+    "difficulty": "easy",
+    "description": "Horizontal rule — a thematic divider"
+  }
+]

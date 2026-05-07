@@ -1,0 +1,129 @@
+/* ===== Victory Screen Layout ===== */
+#victory-screen {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.75rem;
+  text-align: center;
+  padding: 2rem 1rem;
+  position: relative;
+  overflow: hidden;
+}
+
+#victory-screen h1 {
+  color: var(--dark-cyan);
+  font-size: clamp(2rem, 6vw, 3.2rem);
+}
+
+.end-flavour {
+  color: var(--pearl-aqua);
+  font-size: 1rem;
+}
+
+/* ===== Stage-clear variant (simplified layout, no rank badge) ===== */
+.victory--stage-clear h1 {
+  color: var(--golden-orange);
+  font-size: clamp(1.8rem, 5vw, 2.8rem);
+}
+
+.victory--stage-clear .btn-restart {
+  border-color: var(--golden-orange);
+  font-size: 1.05rem;
+  padding: 0.65rem 2.5rem;
+}
+
+.victory--stage-clear .btn-restart:hover {
+  background: var(--golden-orange);
+  color: var(--ink-black);
+}
+
+/* ===== Rank Badge ===== */
+.rank-badge {
+  width: 90px;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+  font-family: var(--font-mono);
+  font-size: 2.2rem;
+  font-weight: bold;
+  letter-spacing: -0.02em;
+  position: relative;
+}
+
+.rank-badge--S {
+  background: var(--golden-orange);
+  color: var(--ink-black);
+  box-shadow: 0 0 30px var(--golden-orange), 0 0 60px rgba(238,155,0,0.4);
+  animation: rank-s-pulse 1.5s ease-in-out infinite;
+}
+
+.rank-badge--A {
+  background: var(--dark-cyan);
+  color: var(--ink-black);
+  box-shadow: 0 0 20px var(--dark-cyan);
+}
+
+.rank-badge--B {
+  background: var(--pearl-aqua);
+  color: var(--ink-black);
+  box-shadow: 0 0 14px var(--pearl-aqua);
+}
+
+.rank-badge--C {
+  background: var(--vanilla-custard);
+  color: var(--ink-black);
+}
+
+@keyframes rank-s-pulse {
+  0%, 100% { box-shadow: 0 0 30px var(--golden-orange), 0 0 60px rgba(238,155,0,0.4); }
+  50%       { box-shadow: 0 0 50px var(--golden-orange), 0 0 100px rgba(238,155,0,0.6); }
+}
+
+.rank-label {
+  font-size: 0.78rem;
+  color: var(--pearl-aqua);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-top: 0.4rem;
+}
+
+/* ===== Particle Burst Container ===== */
+.particle-origin {
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+/* individual .particle styled in animations.css */
+
+/* ===== Buttons ===== */
+.btn-restart {
+  font-size: 1rem;
+  padding: 0.7rem 2.2rem;
+}
+
+/* ===== Share button ===== */
+.btn-share {
+  background: transparent;
+  border-color: var(--dark-teal);
+  color: var(--pearl-aqua);
+  font-size: 0.85rem;
+  padding: 0.4rem 1rem;
+}
+
+.btn-share:hover { border-color: var(--dark-cyan); color: var(--dark-cyan); background: transparent; }
+
+.share-confirm {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--dark-cyan);
+  min-height: 1.2em;
+}

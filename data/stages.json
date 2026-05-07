@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "The Gatehouse",
+    "flavour": "Something scraggly blocks the entrance.",
+    "monsterId": "goblin",
+    "monsterHP": 66,
+    "errorsAllowed": 3,
+    "snippetWeights": { "easy": 10, "medium": 0, "hard": 0 },
+    "environment": "gatehouse"
+  },
+  {
+    "id": 2,
+    "name": "The Corridor",
+    "flavour": "Bones rattle in the dark ahead.",
+    "monsterId": "skeleton",
+    "monsterHP": 99,
+    "errorsAllowed": 3,
+    "snippetWeights": { "easy": 8, "medium": 2, "hard": 0 },
+    "environment": "corridor"
+  },
+  {
+    "id": 3,
+    "name": "The Web Chamber",
+    "flavour": "The ceiling is thicker than the walls.",
+    "monsterId": "spider",
+    "monsterHP": 99,
+    "errorsAllowed": 3,
+    "snippetWeights": { "easy": 6, "medium": 4, "hard": 0 },
+    "environment": "webs"
+  },
+  {
+    "id": 4,
+    "name": "The Cistern",
+    "flavour": "Something is dissolving the floor.",
+    "monsterId": "slime",
+    "monsterHP": 132,
+    "errorsAllowed": 3,
+    "snippetWeights": { "easy": 2, "medium": 8, "hard": 0 },
+    "environment": "cistern"
+  },
+  {
+    "id": 5,
+    "name": "The Armory",
+    "flavour": "Rusted weapons line every wall.",
+    "monsterId": "knight",
+    "monsterHP": 132,
+    "errorsAllowed": 3,
+    "snippetWeights": { "easy": 0, "medium": 9, "hard": 1 },
+    "environment": "armory"
+  },
+  {
+    "id": 6,
+    "name": "The Library",
+    "flavour": "The books are screaming.",
+    "monsterId": "wizard",
+    "monsterHP": 132,
+    "errorsAllowed": 3,
+    "snippetWeights": { "easy": 0, "medium": 6, "hard": 4 },
+    "environment": "library"
+  },
+  {
+    "id": 7,
+    "name": "The Catacombs",
+    "flavour": "Every skull is watching you.",
+    "monsterId": "lich",
+    "monsterHP": 165,
+    "errorsAllowed": 2,
+    "snippetWeights": { "easy": 0, "medium": 3, "hard": 7 },
+    "environment": "catacombs"
+  },
+  {
+    "id": 8,
+    "name": "The Forge",
+    "flavour": "The heat here predates fire.",
+    "monsterId": "drake",
+    "monsterHP": 165,
+    "errorsAllowed": 2,
+    "snippetWeights": { "easy": 0, "medium": 0, "hard": 10 },
+    "environment": "forge"
+  },
+  {
+    "id": 9,
+    "name": "The Abyss",
+    "flavour": "There is no floor here. Only CSS.",
+    "monsterId": "shadow",
+    "monsterHP": 198,
+    "errorsAllowed": 2,
+    "snippetWeights": { "easy": 0, "medium": 0, "hard": 10 },
+    "environment": "abyss"
+  },
+  {
+    "id": 10,
+    "name": "The Throne Room",
+    "flavour": "It was always going to end here.",
+    "monsterId": "demon",
+    "monsterHP": 231,
+    "errorsAllowed": 2,
+    "snippetWeights": { "easy": 0, "medium": 0, "hard": 10 },
+    "environment": "throne"
+  }
+]

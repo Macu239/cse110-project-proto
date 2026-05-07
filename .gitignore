@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+claude-code-prompt.md
+refinement.md
+refinement2.md
+refinement3.md

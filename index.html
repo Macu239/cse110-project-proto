@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Dev Dungeon</title>
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <div id="app"></div>
+
+  <script type="module">
+    import { Game } from './js/game.js';
+    const game = new Game();
+    game.init().catch((err) => {
+      document.getElementById('app').innerHTML = `
+        <p style="color:#ae2012;padding:2rem;font-family:monospace;max-width:600px;margin:auto">
+          <strong>Failed to start:</strong> ${err.message}<br><br>
+          Serve this directory from a local HTTP server:<br>
+          <code>npx serve .</code> &nbsp;or&nbsp; <code>python -m http.server 8080</code>
+        </p>`;
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+/* ===== Stage Transition Screen ===== */
+#stage-transition-screen {
+  width: 100%;
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2rem;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.st-cleared-banner {
+  font-family: var(--font-mono);
+  font-size: clamp(1.8rem, 6vw, 3rem);
+  color: var(--golden-orange);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  text-shadow: 0 0 30px var(--golden-orange), 0 0 60px rgba(238,155,0,0.4);
+  animation: stage-cleared-pulse 1.2s ease-in-out infinite;
+}
+
+@keyframes stage-cleared-pulse {
+  0%, 100% { text-shadow: 0 0 30px var(--golden-orange), 0 0 60px rgba(238,155,0,0.4); }
+  50%       { text-shadow: 0 0 50px var(--golden-orange), 0 0 100px rgba(238,155,0,0.6); }
+}
+
+.st-next-label {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--dark-teal);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.st-stage-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.st-stage-num {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  color: var(--pearl-aqua);
+  letter-spacing: 0.08em;
+}
+
+.st-stage-name {
+  font-family: var(--font-mono);
+  font-size: 1.5rem;
+  color: var(--vanilla-custard);
+  letter-spacing: 0.06em;
+}
+
+.st-flavour {
+  font-size: 0.9rem;
+  color: var(--pearl-aqua);
+  font-style: italic;
+  max-width: 28rem;
+  opacity: 0.75;
+}
+
+.st-countdown-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.st-countdown-label {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--dark-teal);
+}
+
+.st-countdown {
+  font-family: var(--font-mono);
+  font-size: 2rem;
+  color: var(--dark-cyan);
+  min-width: 2rem;
+  text-align: center;
+  text-shadow: 0 0 16px var(--dark-cyan);
+}
+
+.st-skip-btn {
+  margin-top: 0.5rem;
+  font-size: 0.82rem;
+  padding: 0.3rem 0.9rem;
+  opacity: 0.7;
+}
+
+.st-skip-btn:hover { opacity: 1; }
+
+/* ===== Mobile ===== */
+@media (max-width: 480px) {
+  .st-cleared-banner { font-size: 1.6rem; }
+  .st-stage-name     { font-size: 1.2rem; }
+}

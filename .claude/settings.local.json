@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node --experimental-vm-modules tests/stageProgress.test.js)",
+      "Bash(dir /s /b *.js *.css *.json)",
+      "Bash(findstr /v node_modules)"
+    ]
+  }
+}

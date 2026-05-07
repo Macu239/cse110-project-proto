@@ -1,0 +1,173 @@
+/* ===== Entrance Screen Layout ===== */
+#entrance-screen {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  text-align: center;
+  padding: 2rem 1rem;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ===== Title ===== */
+.entrance-title {
+  font-family: var(--font-mono);
+  font-size: clamp(1.8rem, 5vw, 2.8rem);
+  color: var(--golden-orange);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  position: relative;
+  line-height: 1.2;
+}
+
+/* Word break wrapper so spaces render correctly between spans */
+.title-word {
+  display: inline-block;
+  margin: 0 0.1em;
+}
+
+/* ===== Tagline ===== */
+.tagline {
+  color: var(--pearl-aqua);
+  font-size: 1.05rem;
+  max-width: 380px;
+}
+
+/* ===== Rules Accordion ===== */
+.rules-accordion {
+  width: 100%;
+  max-width: 400px;
+  text-align: left;
+}
+
+.rules-toggle {
+  background: transparent;
+  border: none;
+  color: var(--dark-cyan);
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  cursor: pointer;
+  padding: 0.3rem 0;
+  letter-spacing: 0.05em;
+  transition: color 0.18s;
+}
+
+.rules-toggle:hover,
+.rules-toggle:focus-visible {
+  color: var(--golden-orange);
+  background: transparent;
+  border: none;
+  outline: none;
+}
+
+.rules {
+  list-style: none;
+  color: var(--vanilla-custard);
+  font-size: 0.9rem;
+  line-height: 2;
+  border: 1px solid var(--dark-teal);
+  padding: 0.75rem 1.5rem;
+  margin-top: 0.4rem;
+  overflow: hidden;
+  transition: max-height 0.3s ease, opacity 0.3s ease;
+  max-height: 300px;
+  opacity: 1;
+}
+
+.rules.rules--collapsed {
+  max-height: 0;
+  opacity: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+  border-color: transparent;
+}
+
+.rules li::before {
+  content: '▸ ';
+  color: var(--golden-orange);
+}
+
+/* ===== Idle Spell Orbit ===== */
+.idle-spell-orbit {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.idle-spell {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--dark-cyan);
+  box-shadow: 0 0 14px var(--dark-cyan), 0 0 28px var(--dark-cyan);
+  position: absolute;
+  top: -7px;
+  left: -7px;
+}
+
+/* ===== Stage Progress ===== */
+.stage-progress {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--dark-teal);
+}
+
+.stage-progress-label {
+  color: var(--pearl-aqua);
+}
+
+.stage-pips {
+  display: flex;
+  gap: 4px;
+}
+
+.stage-pip {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  border: 1px solid var(--dark-teal);
+  background: transparent;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.stage-pip.stage-pip--done {
+  background: var(--golden-orange);
+  border-color: var(--burnt-caramel);
+  box-shadow: 0 0 5px var(--golden-orange);
+}
+
+.stage-progress-count {
+  color: var(--vanilla-custard);
+}
+
+/* ===== Start Button ===== */
+#btn-start {
+  position: relative;
+  z-index: 1;
+  font-size: 1rem;
+  padding: 0.7rem 2.2rem;
+  border-color: var(--golden-orange);
+}
+
+#btn-start:hover {
+  background: var(--golden-orange);
+  border-color: var(--burnt-caramel);
+  color: var(--ink-black);
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 480px) {
+  .entrance-title { font-size: 1.6rem; }
+  .tagline        { font-size: 0.9rem; }
+}

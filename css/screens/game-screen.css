@@ -1,0 +1,460 @@
+/* ===== Game Screen Layout ===== */
+#game-screen {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: 1.5rem 0 2rem;
+}
+
+/* ===== Monster HP Bar ===== */
+#monster-hud {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.75rem;
+}
+
+.stage-badge {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--pearl-aqua);
+  white-space: nowrap;
+  border: 1px solid var(--dark-teal);
+  padding: 0.1rem 0.45rem;
+  border-radius: 3px;
+}
+
+.monster-name {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--rusty-spice);
+  white-space: nowrap;
+  min-width: 6rem;
+}
+
+#hp-bar {
+  flex: 1;
+  height: 14px;
+  background: rgba(0, 95, 115, 0.3);
+  border: 1px solid var(--dark-cyan);
+  overflow: hidden;
+}
+
+#hp-bar-fill {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(to right, var(--oxidized-iron), var(--burnt-caramel), var(--golden-orange));
+  transition: width 0.35s ease;
+}
+
+#hp-text {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--vanilla-custard);
+  white-space: nowrap;
+  min-width: 4rem;
+  text-align: right;
+}
+
+/* ===== Arena ===== */
+#arena {
+  width: 100%;
+  height: 220px;
+  position: relative;
+  background:
+    radial-gradient(ellipse at center, transparent 40%, rgba(0,0,0,0.5) 100%),
+    repeating-linear-gradient(
+      90deg,
+      transparent 0px, transparent 119px,
+      rgba(255,255,255,0.015) 119px, rgba(255,255,255,0.015) 120px
+    ),
+    linear-gradient(180deg, #0d1e28 0%, #0a1520 50%, #061018 100%);
+  border: 1px solid var(--dark-teal);
+  border-bottom: none;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 1rem 2.5rem;
+}
+
+/* Environment tint overlay per stage */
+#arena::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--env-tint, transparent);
+  pointer-events: none;
+  z-index: 0;
+}
+
+#arena[data-env="forge"]    { --env-tint: rgba(200, 80, 10, 0.08); }
+#arena[data-env="abyss"]    { --env-tint: rgba(0, 0, 0, 0.30); }
+#arena[data-env="webs"]     { --env-tint: rgba(80, 0, 120, 0.06); }
+#arena[data-env="cistern"]  { --env-tint: rgba(0, 120, 80, 0.06); }
+#arena[data-env="throne"]   { --env-tint: rgba(140, 0, 0, 0.12); }
+#arena[data-env="catacombs"]{ --env-tint: rgba(60, 0, 80, 0.08); }
+
+/* ===== Dungeon Ceiling ===== */
+.dungeon-ceiling {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 52px;
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(255,255,255,0.03) 0px, rgba(255,255,255,0.03) 1px,
+      transparent 1px, transparent 60px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgba(255,255,255,0.02) 0px, rgba(255,255,255,0.02) 1px,
+      transparent 1px, transparent 26px
+    ),
+    linear-gradient(180deg, #0d1a22 0%, #152535 100%);
+  border-bottom: 2px solid rgba(10, 147, 150, 0.2);
+  z-index: 1;
+}
+
+.stalactite-row {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 30px;
+}
+
+.stalactite {
+  position: absolute;
+  bottom: -1px;
+  width: 0; height: 0;
+  border-style: solid;
+  border-color: #0d1a22 transparent transparent transparent;
+}
+
+/* ===== Dungeon Floor ===== */
+.dungeon-floor {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 42px;
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(255,255,255,0.04) 0px, rgba(255,255,255,0.04) 1px,
+      transparent 1px, transparent 52px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgba(255,255,255,0.03) 0px, rgba(255,255,255,0.03) 1px,
+      transparent 1px, transparent 21px
+    ),
+    linear-gradient(180deg, #152535 0%, #0a1a22 100%);
+  border-top: 2px solid rgba(10, 147, 150, 0.25);
+  z-index: 1;
+}
+
+.dungeon-floor::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(255,255,255,0.025) 0px, rgba(255,255,255,0.025) 1px,
+      transparent 1px, transparent 52px
+    );
+  transform: translateX(26px);
+  opacity: 0.6;
+}
+
+/* ===== Wall Torches ===== */
+.torch {
+  position: absolute;
+  top: 55px;
+  width: 14px;
+  height: 36px;
+  z-index: 2;
+}
+
+.torch--left  { left: 18px; }
+.torch--right { right: 18px; }
+
+.torch::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 3px;
+  width: 8px;
+  height: 22px;
+  background: linear-gradient(180deg, #5a3a1a, #3a2010);
+  border-radius: 2px 2px 3px 3px;
+  box-shadow: inset 1px 0 rgba(255,255,255,0.1);
+}
+
+.torch::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 2px;
+  width: 10px;
+  height: 18px;
+  background: radial-gradient(
+    ellipse at 50% 100%,
+    #fff5cc 0%,
+    var(--golden-orange) 30%,
+    var(--burnt-caramel) 60%,
+    var(--oxidized-iron) 80%,
+    transparent 100%
+  );
+  border-radius: 50% 50% 25% 25%;
+  animation: torch-flicker 0.12s ease-in-out infinite alternate;
+  transform-origin: 50% 100%;
+  filter: blur(0.5px);
+}
+
+.torch--left::before  { box-shadow: inset 1px 0 rgba(255,255,255,0.1), -6px -4px 18px rgba(238,155,0,0.25); }
+.torch--right::before { box-shadow: inset -1px 0 rgba(255,255,255,0.1), 6px -4px 18px rgba(238,155,0,0.25); }
+
+/* ===== Floor Mist ===== */
+.floor-mist {
+  position: absolute;
+  bottom: 40px;
+  left: -10%;
+  width: 120%;
+  height: 28px;
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(10, 147, 150, 0.07) 60%,
+    rgba(10, 147, 150, 0.04) 100%
+  );
+  animation: mist-drift 5s ease-in-out infinite alternate;
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* ===== Monster CSS Art ===== */
+#monster {
+  position: relative;
+  width: 110px;
+  height: 110px;
+  flex-shrink: 0;
+  z-index: 3;
+}
+
+/* Make spell and phase overlay sit above environment layers */
+#spell         { z-index: 3; }
+.phase-overlay { z-index: 10; }
+
+.monster-body {
+  width: 90px;
+  height: 90px;
+  background: radial-gradient(ellipse at 40% 35%, var(--brown-red), var(--oxidized-iron));
+  border-radius: 45% 45% 38% 38% / 50% 50% 40% 40%;
+  position: absolute;
+  top: 8px; left: 10px;
+  box-shadow:
+    0 0 22px var(--rusty-spice),
+    0 0 50px rgba(155, 34, 38, 0.3),
+    inset 0 -12px 18px rgba(0,0,0,0.45);
+}
+
+.monster-eye {
+  width: 18px; height: 18px;
+  background: radial-gradient(circle at 35% 35%, #fff5cc, var(--golden-orange));
+  border-radius: 50%;
+  box-shadow: 0 0 10px var(--golden-orange), 0 0 22px rgba(238,155,0,0.6);
+  position: absolute;
+  top: 22px;
+}
+
+.monster-eye--left  { left: 14px; }
+.monster-eye--right { right: 14px; }
+
+.monster-eye::after {
+  content: '';
+  width: 8px; height: 8px;
+  background: var(--ink-black);
+  border-radius: 50%;
+  position: absolute;
+  top: 5px; left: 5px;
+}
+
+.monster-mouth {
+  width: 46px; height: 16px;
+  border: 3px solid var(--vanilla-custard);
+  border-top: none;
+  border-radius: 0 0 24px 24px;
+  position: absolute;
+  bottom: 14px; left: 50%;
+  transform: translateX(-50%);
+}
+
+.monster-tooth {
+  width: 8px; height: 10px;
+  background: var(--vanilla-custard);
+  position: absolute;
+  bottom: 23px;
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+}
+
+.monster-tooth--left  { left: 27px; }
+.monster-tooth--right { right: 27px; }
+
+.monster-shadow {
+  width: 70px; height: 12px;
+  background: rgba(0,0,0,0.45);
+  border-radius: 50%;
+  position: absolute;
+  bottom: 0; left: 50%;
+  transform: translateX(-50%);
+  filter: blur(4px);
+}
+
+/* ===== Spell Projectile ===== */
+.spell {
+  --spell-color: var(--dark-cyan);
+  position: absolute;
+  left: 2.5rem;
+  top: 50%;
+  transform: translateY(-50%) scale(0.3);
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  background: radial-gradient(circle, white, var(--spell-color));
+  box-shadow: 0 0 14px var(--spell-color);
+  opacity: 0;
+  transition: transform 0.08s ease, box-shadow 0.3s ease, background 0.3s ease;
+  pointer-events: none;
+}
+
+.spell--active { opacity: 1; }
+
+/* ===== Phase Transition Overlay ===== */
+.phase-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  z-index: 10;
+  opacity: 0;
+}
+
+.phase-text {
+  font-family: var(--font-mono);
+  font-size: 1.1rem;
+  letter-spacing: 0.08em;
+  padding: 0.5rem 1.2rem;
+  border: 1px solid currentColor;
+  background: rgba(0,18,25,0.8);
+}
+
+.phase-overlay--phase-2 .phase-text { color: var(--golden-orange); }
+.phase-overlay--phase-3 .phase-text { color: var(--oxidized-iron); }
+
+/* ===== Player HUD ===== */
+#player-hud {
+  width: 100%;
+  background: rgba(0, 95, 115, 0.1);
+  border: 1px solid var(--dark-teal);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  transition: background 0.3s, border-color 0.3s;
+}
+
+#player-hud.hud--damage {
+  animation: hud-damage 0.6s ease;
+}
+
+/* Snippet display */
+#snippet-area {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+#snippet-description {
+  font-size: 1.15rem;
+  color: var(--pearl-aqua);
+  min-height: 1.4em;
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+#snippet-display {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 1.05rem;
+  color: var(--golden-orange);
+  background: rgba(0, 18, 25, 0.75);
+  padding: 0.45rem 0.8rem;
+  border-left: 3px solid var(--dark-cyan);
+  min-height: 2.2rem;
+  word-break: break-all;
+}
+
+/* Typing input */
+#input-area { display: flex; }
+
+#spell-input {
+  flex: 1;
+  background: var(--ink-black);
+  color: var(--vanilla-custard);
+  border: 2px solid var(--dark-cyan);
+  padding: 0.55rem 0.8rem;
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.18s, background 0.18s;
+}
+
+#spell-input::placeholder {
+  color: var(--dark-teal);
+  opacity: 0.8;
+}
+
+#spell-input:focus            { border-color: var(--golden-orange); }
+#spell-input.input--error     { border-color: var(--oxidized-iron); background: rgba(174,32,18,0.12); }
+
+/* Hearts & errors row */
+#hearts-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#hearts {
+  display: flex;
+  gap: 0.3rem;
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+#error-pips { display: flex; gap: 0.4rem; }
+
+.error-pip {
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  border: 1px solid var(--rusty-spice);
+  background: transparent;
+}
+
+.error-pip.error-pip--filled {
+  background: var(--rusty-spice);
+  box-shadow: 0 0 6px var(--rusty-spice);
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 480px) {
+  #arena           { height: 170px; padding: 0.75rem 1.5rem; }
+  #monster         { width: 88px; height: 88px; }
+  .monster-body    { width: 72px; height: 72px; }
+  .monster-eye     { width: 14px; height: 14px; top: 18px; }
+  .monster-eye--left  { left: 10px; }
+  .monster-eye--right { right: 10px; }
+  #snippet-display { font-size: 0.9rem; }
+  #spell-input     { font-size: 0.9rem; }
+}

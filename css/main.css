@@ -1,0 +1,97 @@
+/* ===== Page Shell ===== */
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+#app {
+  width: 100%;
+  max-width: 720px;
+  padding: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+
+/* ===== Shared Button Base ===== */
+button {
+  background: var(--dark-teal);
+  color: var(--vanilla-custard);
+  border: 2px solid var(--dark-cyan);
+  padding: 0.6rem 1.8rem;
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  cursor: pointer;
+  letter-spacing: 0.06em;
+  transition: background 0.18s, border-color 0.18s, color 0.18s;
+}
+
+button:hover,
+button:focus-visible {
+  background: var(--dark-cyan);
+  border-color: var(--golden-orange);
+  color: var(--ink-black);
+  outline: none;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ===== Shared Stats Panel (victory + defeat) ===== */
+.stats {
+  display: flex;
+  border: 1px solid var(--dark-teal);
+  overflow: hidden;
+  width: 100%;
+}
+
+.stat-block {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 0.9rem 1rem;
+  border-right: 1px solid var(--dark-teal);
+  background: rgba(0, 95, 115, 0.12);
+}
+
+.stat-block:last-child { border-right: none; }
+
+.stat-label {
+  font-size: 0.75rem;
+  color: var(--pearl-aqua);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.stat-value {
+  font-family: var(--font-mono);
+  font-size: 1.4rem;
+  color: var(--golden-orange);
+  margin-top: 0.25rem;
+}
+
+/* ===== Shared Hearts ===== */
+.heart--full  { color: var(--rusty-spice); }
+.heart--empty { color: var(--dark-teal); opacity: 0.5; }
+
+/* ===== Mobile ===== */
+@media (max-width: 480px) {
+  .stats {
+    flex-direction: column;
+  }
+
+  .stat-block {
+    border-right: none;
+    border-bottom: 1px solid var(--dark-teal);
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .stat-block:last-child { border-bottom: none; }
+}

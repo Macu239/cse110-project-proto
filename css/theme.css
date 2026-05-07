@@ -1,0 +1,79 @@
+/* ===== CSS Custom Properties ===== */
+:root {
+  --ink-black:       #001219;
+  --dark-teal:       #005f73;
+  --dark-cyan:       #0a9396;
+  --pearl-aqua:      #94d2bd;
+  --vanilla-custard: #e9d8a6;
+  --golden-orange:   #ee9b00;
+  --burnt-caramel:   #ca6702;
+  --rusty-spice:     #bb3e03;
+  --oxidized-iron:   #ae2012;
+  --brown-red:       #9b2226;
+
+  --font-mono: 'Courier New', 'Consolas', 'Lucida Console', monospace;
+  --font-ui:   'Segoe UI', system-ui, sans-serif;
+}
+
+/* ===== Reset ===== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== Base ===== */
+html, body {
+  height: 100%;
+  background-color: var(--ink-black);
+  color: var(--pearl-aqua);
+  font-family: var(--font-ui);
+  overflow-x: hidden;
+}
+
+/* ===== Typography ===== */
+h1 {
+  font-family: var(--font-mono);
+  font-size: clamp(1.8rem, 5vw, 2.8rem);
+  color: var(--golden-orange);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-family: var(--font-mono);
+  color: var(--dark-cyan);
+}
+
+code,
+#snippet-display,
+#spell-input,
+.monster-name,
+kbd {
+  font-family: var(--font-mono);
+}
+
+kbd {
+  background: var(--dark-teal);
+  color: var(--vanilla-custard);
+  border: 1px solid var(--dark-cyan);
+  padding: 0.1em 0.4em;
+  font-size: 0.85em;
+  border-radius: 3px;
+}
+
+/* ===== Scanline Overlay ===== */
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(10, 147, 150, 0.025) 2px,
+    rgba(10, 147, 150, 0.025) 4px
+  );
+  pointer-events: none;
+  z-index: 9999;
+}
